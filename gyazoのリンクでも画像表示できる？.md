@@ -38,4 +38,12 @@
     - after : https://i.gyazo.com/62c4d95e8e6fd26398d6a7a775fce4d7.png
 - `i.` と `.png` つけるだけ？
 - 公開してないやつで試してみる
+    - 画像だけ表示
+    - https://gyazo.com/72755ae324d326f0a9f9ed9e6c2af565
+    - https://i.gyazo.com/72755ae324d326f0a9f9ed9e6c2af565.png
+        - これを他人も見れるかってことよね
+        - **見れます**
+- メタデータ公開offにしてみると？
+
+
 
