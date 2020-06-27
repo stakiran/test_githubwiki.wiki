@@ -1,12 +1,17 @@
 `[https://gyazo.com/72755ae324d326f0a9f9ed9e6c2af565]` これを
 
 ```
-![image](https://gyazo.com/72755ae324d326f0a9f9ed9e6c2af565)
+:x: ![image](https://gyazo.com/72755ae324d326f0a9f9ed9e6c2af565)
+
+:o: ![image](https://i.gyazo.com/72755ae324d326f0a9f9ed9e6c2af565.png)
+
 ```
 
-↓ さて結果は
-
+## :x:
 ![image](https://gyazo.com/72755ae324d326f0a9f9ed9e6c2af565)
+
+## :o:
+![image](https://i.gyazo.com/72755ae324d326f0a9f9ed9e6c2af565.png)
 
 ## 結果
 ダメです。
@@ -44,6 +49,8 @@
         - これを他人も見れるかってことよね
         - **見れます**
 - メタデータ公開offにしてみると？
+    - **見えます**
+
 
 
 
